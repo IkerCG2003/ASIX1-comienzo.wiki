@@ -21,8 +21,13 @@ La página oficial de [Google](https://www.google.es/) es [google.es](https://ww
 
 **Tablas**
 |:one:|:two:|:three:
-|---------------------|---------------------|---------------------|
+|---------------------|---------------------|--|-------------------|
 |Contenido de la celda|Contenido de la celda|Contenido de la celda|
 |Contenido de la celda|Contenido de la celda|Contenido de la celda|
 |Contenido de la celda|Contenido de la celda|Contenido de la celda|
 |Contenido de la celda|Contenido de la celda|Contenido de la celda|
+
+**Alinear el texto**
+
+|Izquierda|Centro|Derecha|
+
