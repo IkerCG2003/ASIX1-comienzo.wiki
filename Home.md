@@ -18,8 +18,8 @@ La página oficial de [Google](https://www.google.es/) es [google.es](https://ww
 @octocat 👍 This PR looks great - It's ready to merge! 💻 
 
 **Tablas**
-|:one:|:two:|:three:|
-|------------------------------------------------------|
+|:one:|:two:|:three:
+|---------------------|---------------------|---------------------|
 |Contenido de la celda|Contenido de la celda|Contenido de la celda|
 |Contenido de la celda|Contenido de la celda|Contenido de la celda|
 |Contenido de la celda|Contenido de la celda|Contenido de la celda|
