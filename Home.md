@@ -13,3 +13,6 @@ La página oficial de [Google](https://www.google.es/) es [google.es](https://ww
 1. Primer elemento de una lista
    - Primer elemento de la lista anidado
      - Segundo elemento de la lista anidado
+
+**Emojis**
+@octocat 👍 This PR looks great - It's ready to merge! 💻 
